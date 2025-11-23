@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AML Interactive Presentation</title>
+<style>
+body { font-family: Arial, sans-serif; padding: 20px; }
+h1 { color: #2c3e50; }
+.section { margin-bottom: 20px; }
+button { padding: 10px 15px; margin-top: 10px; cursor: pointer; }
+.content { display: none; margin-top: 10px; border-left: 3px solid #2c3e50; padding-left: 10px; }
+</style>
+</head>
+<body>
+<h1>AML Interactive Presentation</h1>
+
+<div class="section">
+  <button onclick="toggleContent(this)">AMLAR</button>
+  <div class="content">
+    <p>Overview of AMLAR, UK Money Laundering Regulations, OPBAS supervision, crypto oversight, and asset recovery powers.</p>
+  </div>
+</div>
+
+<div class="section">
+  <button onclick="toggleContent(this)">FATF</button>
+  <div class="content">
+    <p>FATF sets global AML/CFT standards. Next Mutual Evaluation Review (MER) in 2027 will check AMLAR effectiveness, crypto rules, and SAR quality.</p>
+  </div>
+</div>
+
+<div class="section">
+  <button onclick="toggleContent(this)">REP CRIM & FSMA</button>
+  <div class="content">
+    <p>REP CRIM requires reporting of suspicions by authorized persons. FSMA changes affect authorization and supervision.</p>
+  </div>
+</div>
+
+<script>
+function toggleContent(btn) {
+  const content = btn.nextElementSibling;
+  content.style.display = content.style.display === 'block' ? 'none' : 'block';
+}
+</script>
+</body>
+</html>
